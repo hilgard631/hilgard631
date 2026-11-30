@@ -101,11 +101,12 @@ const SplashOffer: React.FC = () => {
             </div>
             <h3 className="text-primary text-xl mt-2">{wine.name}</h3>
             <p>${wine.price.toFixed(2)}</p>
-            {/* {wine.inventory && (
-              <span className="text-xs bg-primary text-white font-semibold px-2 py-1 rounded-sm">
-                {wine.inventory}
-              </span>
-            )} */}
+            {wine.name === "Cabernet Sauvignon" &&
+              (wine.year === 2020 || wine.year === 2022) && (
+                <span className="mt-3 inline-block rounded-sm bg-primary px-3 py-1 text-sm font-semibold text-white">
+                  December offer
+                </span>
+              )}
           </div>
         ))}
       </div>

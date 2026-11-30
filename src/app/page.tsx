@@ -1,4 +1,5 @@
 import DisclaimerModal from "./components/disclaimer";
+import DecemberOffer from "./components/DecemberOffer";
 import SplashAbout from "./splashAbout";
 
 import SplashHistory from "./splashHistory";
@@ -14,6 +15,7 @@ export default function Home() {
     <main className="flex flex-col w-full mx-auto">
       <DisclaimerModal />
       <SplashIntro />
+      <DecemberOffer />
       <SplashAbout />
       <StickyNav />
       <SplashHistory />

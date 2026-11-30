@@ -30,7 +30,7 @@ const wines = [
   {
     name: "Dilly Dally",
     type: "White Blend",
-    inventory: "Low Inventory",
+    inventory: "Sold Out",
     year: "non vintage",
     price: 30.0,
     location: "Yolo County",

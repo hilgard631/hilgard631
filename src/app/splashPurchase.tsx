@@ -1,5 +1,6 @@
 import Link from "next/link";
 import MapEmbed from "./components/mapEmbed";
+import { decemberSales } from "./lib/decemberOffer";
 
 const SplashPurchase: React.FC = () => {
   return (
@@ -42,18 +43,38 @@ const SplashPurchase: React.FC = () => {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pb-4">
           <div>
-            <h2 className="text-lg font-bold mb-1">November</h2>
+            <h2 className="text-lg font-bold mb-1">December</h2>
             <ul className="list-inside space-y-1">
-              <li>Thursday, November 12, 11 AM-1 PM</li>
-              <li>Tuesday, November 24, 12-2 PM</li>
+              {decemberSales.map((sale) => (
+                <li key={sale.date}>
+                  <time dateTime={sale.date}>{sale.label}</time>, {sale.hours}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 border-l-2 border-primary pl-3 text-sm">
+              <strong className="text-primary">December special:</strong> Buy
+              a 2020 or 2022 UC Davis Cabernet Sauvignon ($125) and get $40
+              toward a second bottle in the same transaction.{" "}
+              <Link
+                className="underline text-primary hover:text-primary-light"
+                href="/#december-offer"
+              >
+                View offer
+              </Link>
+            </p>
+          </div>
+          <div>
+            <h2 className="text-lg font-bold mb-1">January</h2>
+            <ul className="list-inside space-y-1">
+              <li>Thursday, January 14, 12 PM-2 PM</li>
+              <li>Friday, January 29, 12 PM-2 PM</li>
             </ul>
           </div>
           <div>
-            <h2 className="text-lg font-bold mb-1">December</h2>
+            <h2 className="text-lg font-bold mb-1">February</h2>
             <ul className="list-inside space-y-1">
-              <li>Friday, December 11, 2 PM-4 PM</li>
-              <li>Tuesday, December 15, 2 PM-4 PM</li>
-              <li>Thursday, December 17, 11 AM-1 PM</li>
+              <li>Thursday, February 11, 12 PM-2 PM</li>
+              <li>Friday, February 26, 12 PM-2 PM</li>
             </ul>
           </div>
         </div>
