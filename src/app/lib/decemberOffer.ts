@@ -14,4 +14,9 @@ export const decemberSales = [
     label: "Thursday, December 17",
     hours: "11 AM–1 PM",
   },
+  {
+    date: "2026-12-23",
+    label: "Wednesday, December 23",
+    hours: "11 AM–1 PM",
+  },
 ];

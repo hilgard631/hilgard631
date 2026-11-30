@@ -86,7 +86,7 @@ export default function DecemberOffer() {
           <h3 className="text-xl text-primary">
             Shop in person during our December wine sales
           </h3>
-          <ul className="mt-5 grid gap-4 sm:grid-cols-3">
+          <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {decemberSales.map((sale) => (
               <li key={sale.date} className="border-l-2 border-primary/30 pl-4">
                 <time dateTime={sale.date} className="block font-semibold">
@@ -112,7 +112,7 @@ export default function DecemberOffer() {
             </Link>
           </div>
           <p className="mt-6 text-sm text-secondary-f">
-            Available only during these three December 2026 sales. The $40
+            Available only during these four December 2026 sales. The $40
             credit must be used toward a second bottle in the same in-person
             transaction.
           </p>
